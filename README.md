@@ -58,11 +58,11 @@ The project uses publicly available datasets from:
 
 ### 2. Manufacturing Output Trend
 
-![Manufacturing Output](./visualizations/manufacturing_output_trend.png)
+![Manufacturing Output](https://raw.githubusercontent.com/stutisingh06/carbon-credits-india-carbon-market/main/visualizations/manufacturing_output_trend%20.png)
 
 ### 3. Emission Intensity Trend
 
-![Emission Intensity](./visualizations/emission_intensity_trend.png)
+![Emission Intensity](https://raw.githubusercontent.com/stutisingh06/carbon-credits-india-carbon-market/main/visualizations/emission_intensity_trend%20.png)
 
 ### 4. Correlation Analysis
 
